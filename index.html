@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Soil Sensor Setup | Настройка датчика влажности</title>
     
-    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- ESP Web Tools -->
@@ -136,7 +135,6 @@
             flex-shrink: 0;
         }
 
-        /* Components Grid */
         .components-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -154,7 +152,6 @@
 
         .component-card i { margin-bottom: 10px; color: var(--primary); }
 
-        /* Table styles */
         .table-wrapper { overflow-x: auto; margin: 20px 0; }
         table {
             width: 100%;
@@ -338,8 +335,8 @@
             <p id="t-step5-intro">Зайдите в приложение <a href="https://play.google.com/store/apps/details?id=com.plants.houseplantcareassistant" target="_blank">Houseplant Care+</a> и выполните следующие шаги:</p>
             <ol style="padding-left: 20px;">
                 <li id="t-cal-1" style="margin-bottom: 10px;">Перейдите в раздел Инструменты -> Мои датчики IoT.</li>
-                <li id="t-cal-2" style="margin-bottom: 10px;">В меню настроек проверьте, что указан адрес <code>http://moisture.local</code> (если плата не найдется, используйте ее IP).</li>
-                <li id="t-cal-3" style="margin-bottom: 10px;">Держите датчик в воздухе, зажмите пальцем в середине кружка в карточке "Влажность почвы" — датчик вернет "сырое" значение (0%). Запишите его.</li>
+                <li id="t-cal-2" style="margin-bottom: 10px;">В меню настроек(иконка ключ) проверьте, что указан адрес <code>https://moisture.local</code> (если плата не найдется, используйте ее IP).</li>
+                <li id="t-cal-3" style="margin-bottom: 10px;">Держите датчик в воздухе, зажмите пальцем в середине кружка в карточке "Влажность почвы" - датчик вернет "сырое" значение (0%). Запишите его.</li>
                 <li id="t-cal-4" style="margin-bottom: 10px;">Опустите датчик в воду до белой полоски и произведите замер. Это будет значение для 100% влажности.</li>
                 <li id="t-cal-5" style="margin-bottom: 10px;">Вернитесь в настройки, введите значения в поля "Влажно" и "Сухо", нажмите "Откалибровать" и "Сохранить".</li>
                 <li id="t-cal-6" style="margin-bottom: 10px;">Вы можете настроить уведомления в том же окне. Потребуются разрешения на уведомления.</li>
@@ -347,7 +344,7 @@
         </div>
 
         <footer id="t-footer-container" style="text-align: center; margin-top: 60px; padding-bottom: 40px; color: var(--text-light); font-size: 0.85rem; line-height: 1.8;">
-            <div id="t-footer-text">Built with ❤️ for plants | 2026 | ESP32 WROOM 32D</div>
+            <div id="t-footer-text">Built with ❤️ for plants |August Medici| 2026 | ESP32 WROOM 32D</div>
             <div>
                 <a id="t-footer-link" href="https://denis00001.github.io/Android/" style="color: var(--success); text-decoration: none; font-weight: 600;">
                     ← Back to Houseplant Care+
@@ -404,14 +401,14 @@
                 step5Title: "Калибровка",
                 step5Intro: "Зайдите в приложение <a href='https://play.google.com/store/apps/details?id=com.plants.houseplantcareassistant' target='_blank'>Houseplant Care+</a> и выполните следующие шаги:",
                 cal1: "Перейдите в раздел Инструменты -> Мои датчики IoT.",
-                cal2: "В меню настроек проверьте, что указан адрес <code>http://moisture.local</code> (если плата не найдется, используйте ее IP).",
-                cal3: "Держите датчик в воздухе, зажмите пальцем в середине кружка в карточке 'Влажность почвы' — датчик вернет 'сырое' значение (0%). Запишите его.",
+                cal2: "В меню настроек(иконка ключ) проверьте, что указан адрес <code>https://moisture.local</code> (если плата не найдется, используйте ее IP).",
+                cal3: "Держите датчик в воздухе, зажмите пальцем в середине кружка в карточке 'Влажность почвы' - датчик вернет 'сырое' значение (0%). Запишите его.",
                 cal4: "Опустите датчик в воду до белой полоски и произведите замер. Это будет значение для 100% влажности.",
                 cal5: "Вернитесь в настройки, введите значения в поля 'Влажно' и 'Сухо', нажмите 'Откалибровать' и 'Сохранить'.",
                 cal6: "Вы можете настроить уведомления в том же окне. Потребуются разрешения на уведомления.",
                 errTitle: "⚠ Ошибка безопасности!",
                 errText: "Web Serial API работает только через HTTPS. Открытие локального файла (.html) не позволит прошить плату.",
-                footerText: "Разработано с ❤️ для растений | 2026 | ESP32 WROOM 32D",
+                footerText: "Разработано с ❤️ для растений |Август Медичи| 2026 | ESP32 WROOM 32D",
                 footerLink: "← Вернуться к Houseplant Care+"
             },
             en: {
@@ -455,14 +452,14 @@
                 step5Title: "Calibration",
                 step5Intro: "Open the <a href='https://play.google.com/store/apps/details?id=com.plants.houseplantcareassistant' target='_blank'>Houseplant Care+</a> app and follow these steps:",
                 cal1: "Navigate to Tools -> My IoT Sensors.",
-                cal2: "In the settings menu, ensure the address is set to <code>http://moisture.local</code> (if the board cannot be found, use its IP address).",
-                cal3: "Hold the sensor in the air, then press and hold the center of the circle inside the 'Soil Moisture' card — the sensor will return a 'raw' value (0%). Write this number down.",
+                cal2: "In the settings menu(wrench icon), ensure the address is set to <code>https://moisture.local</code> (if the board cannot be found, use its IP address).",
+                cal3: "Hold the sensor in the air, then press and hold the center of the circle inside the 'Soil Moisture' card - the sensor will return a 'raw' value (0%). Write this number down.",
                 cal4: "Submerge the sensor in water up to the white line and take a measurement. This will be the value for 100% moisture.",
                 cal5: "Go back to settings, enter the values into the 'Wet' and 'Dry' fields, then click 'Calibrate' and 'Save'.",
                 cal6: "You can configure notification thresholds in the same window. Notification permissions will be required.",
                 errTitle: "⚠ Security Error!",
                 errText: "Web Serial API requires HTTPS. Local HTML files cannot flash the board.",
-                footerText: "Built with ❤️ for plants | 2026 | ESP32 WROOM 32D",
+                footerText: "Built with ❤️ for plants |August Medici| 2026 | ESP32 WROOM 32D",
                 footerLink: "← Back to Houseplant Care+"
             }
         };
