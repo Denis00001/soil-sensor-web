@@ -402,13 +402,13 @@
                 step4Title: "Настройка Wi-Fi",
                 step4Desc: "После прошивки плата создаст точку доступа <code>Soil-Sensor-Setup</code>. Подключитесь к ней с телефона, выберите ваш домашний Wi-Fi и введите пароль. Плата перезагрузится.",
                 step5Title: "Калибровка",
-                step5Intro: "Зайдите в приложение Houseplant Care+(https://play.google.com/store/apps/details?id=com.plants.houseplantcareassistant) и выполните следующие шаги:",
+                step5Intro: "Зайдите в приложение <a href='https://play.google.com/store/apps/details?id=com.plants.houseplantcareassistant' target='_blank'>Houseplant Care+</a> и выполните следующие шаги:",
                 cal1: "Перейдите в раздел Инструменты -> Мои датчики IoT.",
-                cal2: "В меню настроек проверьте, что указан адрес http://moisture.local (или IP платы).",
-                cal3: "Держите датчик в воздухе (0%) и получите 'сырое' значение долгим нажатием на кружок.",
-                cal4: "Опустите датчик в воду до белой полоски для получения значения 100% влажности.",
-                cal5: "Введите значения в настройки, нажмите 'Откалибровать' и 'Сохранить'.",
-                cal6: "Настройте уведомления, предоставив необходимые разрешения в приложении.",
+                cal2: "В меню настроек проверьте, что указан адрес <code>http://moisture.local</code> (если плата не найдется, используйте ее IP).",
+                cal3: "Держите датчик в воздухе, зажмите пальцем в середине кружка в карточке 'Влажность почвы' — датчик вернет 'сырое' значение (0%). Запишите его.",
+                cal4: "Опустите датчик в воду до белой полоски и произведите замер. Это будет значение для 100% влажности.",
+                cal5: "Вернитесь в настройки, введите значения в поля 'Влажно' и 'Сухо', нажмите 'Откалибровать' и 'Сохранить'.",
+                cal6: "Вы можете настроить уведомления в том же окне. Потребуются разрешения на уведомления.",
                 errTitle: "⚠ Ошибка безопасности!",
                 errText: "Web Serial API работает только через HTTPS. Открытие локального файла (.html) не позволит прошить плату.",
                 footerText: "Разработано с ❤️ для растений | 2026 | ESP32 WROOM 32D",
@@ -453,13 +453,13 @@
                 step4Title: "Wi-Fi Configuration",
                 step4Desc: "After flashing, the board creates a <code>Soil-Sensor-Setup</code> hotspot. Connect via phone, select your Wi-Fi, and enter the password.",
                 step5Title: "Calibration",
-                step5Intro: "Open Houseplant Care+ app(https://play.google.com/store/apps/details?id=com.plants.houseplantcareassistant) and follow these steps:",
+                step5Intro: "Open the <a href='https://play.google.com/store/apps/details?id=com.plants.houseplantcareassistant' target='_blank'>Houseplant Care+</a> app and follow these steps:",
                 cal1: "Navigate to Tools -> My IoT Sensors.",
-                cal2: "Ensure the address is http://moisture.local (or use the board's IP).",
-                cal3: "Hold sensor in air (0%), long press the moisture circle to get the 'Dry' raw value.",
-                cal4: "Submerge sensor in water to the white line to get the 'Wet' (100%) value.",
-                cal5: "Enter these values in settings, click 'Calibrate' and then 'Save'.",
-                cal6: "Configure notification thresholds and grant necessary app permissions.",
+                cal2: "In the settings menu, ensure the address is set to <code>http://moisture.local</code> (if the board cannot be found, use its IP address).",
+                cal3: "Hold the sensor in the air, then press and hold the center of the circle inside the 'Soil Moisture' card — the sensor will return a 'raw' value (0%). Write this number down.",
+                cal4: "Submerge the sensor in water up to the white line and take a measurement. This will be the value for 100% moisture.",
+                cal5: "Go back to settings, enter the values into the 'Wet' and 'Dry' fields, then click 'Calibrate' and 'Save'.",
+                cal6: "You can configure notification thresholds in the same window. Notification permissions will be required.",
                 errTitle: "⚠ Security Error!",
                 errText: "Web Serial API requires HTTPS. Local HTML files cannot flash the board.",
                 footerText: "Built with ❤️ for plants | 2026 | ESP32 WROOM 32D",
@@ -509,9 +509,9 @@
             document.getElementById('t-step4-desc').innerHTML = t.step4Desc;
 
             document.getElementById('t-step5-title').innerText = t.step5Title;
-            document.getElementById('t-step5-intro').innerHTML = t.step5Intro;
+            document.getElementById('t-step5-intro').innerHTML = t.step5Intro; // Передает ссылку как HTML
             document.getElementById('t-cal-1').innerText = t.cal1;
-            document.getElementById('t-cal-2').innerHTML = t.cal2;
+            document.getElementById('t-cal-2').innerHTML = t.cal2; // Передает тег <code> как HTML
             document.getElementById('t-cal-3').innerText = t.cal3;
             document.getElementById('t-cal-4').innerText = t.cal4;
             document.getElementById('t-cal-5').innerText = t.cal5;
